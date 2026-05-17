@@ -1,0 +1,18 @@
+Inicio
+{
+var [5] [4] int Paradas;
+
+var int filax 
+read (filax)
+
+var int columnaY
+read (ColumnaY)
+
+If (0 <= filaX ≤ 5 and 0<= columnaY ≤ 4) { 
+Print(paradas[filax] [columnas]);
+}ELSE{
+PRINT(error -1 puesto no existe);}
+}return 0;
+
+fin
+
